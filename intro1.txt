@@ -1,0 +1,101 @@
+What git init actually does
+
+When you type:
+
+git init
+
+
+Git creates a hidden folder called .git inside your project folder.
+
+This folder is like Git’s memory box: it will store all versions, history, branches, and info about your project.
+
+After git init, your folder becomes a Git repository, but nothing is tracked yet.
+
+
+Yes ✅ after you run git init, your project officially becomes a Git project.
+
+Here’s the simple explanation:
+
+🔹 What “become a Git project” really means
+
+Your folder now has a hidden .git folder.
+
+Git is ready to track changes in this project.
+
+You can now use all Git commands (git add, git commit, git branch, etc.) on it.
+
+It’s still on your computer, but Git considers it a “Git repository” (aka Git project).
+
+Think of it like:
+
+Before git init → just a normal folder.
+
+After git init → Git knows this is your project, it can now track changes, save history, create branches, etc.
+
+🔹 Important
+
+Just running git init doesn’t track any files yet.
+
+Files start being tracked only when you do:
+
+git add <file>
+git commit -m "message"
+
+
+✅ In short:
+git init = turns your normal folder into a Git project (local Git repository), ready to track and manage changes.
+
+🔹 Basic Git Commands Cheat Sheet
+Command	Meaning / Purpose	Example
+git init	Initialize a new Git repository (make the folder a Git project)	git init
+git status	Check which files are tracked, untracked, or changed	git status
+git add <file>	Stage a file to include it in the next commit	git add index.html
+git add .	Stage all changed files at once	git add .
+git commit -m "message"	Save a snapshot of staged files with a message	git commit -m "Added homepage"
+git log	View the history of commits	git log
+git branch	List all branches or create a new branch	git branch / git branch feature1
+git checkout <branch>	Switch to a different branch	git checkout feature1
+git merge <branch>	Merge another branch into the current branch	git merge feature1
+git clone <repo_url>	Copy an existing repository from GitHub/GitLab to your computer	git clone https://github.com/user/project.git
+git pull	Fetch latest changes from remote and merge into local branch	git pull origin main
+git push	Upload your commits to a remote repository (GitHub, GitLab, etc.)	git push origin main
+git remote add origin <url>	Link your local repo to a remote repo	git remote add origin https://github.com/user/project.git
+git diff	See the changes made in files that are not yet staged	git diff
+git reset <file>	Unstage a file (remove from staging area)	git reset index.html
+git rm <file>	Delete a file and stage the deletion	git rm oldfile.txt
+git stash	Temporarily save changes you don’t want to commit yet	git stash
+git stash pop	Retrieve stashed changes	git stash pop
+git show <commit_id>	Show details of a specific commit	git show a1b2c3d
+git tag <name>	Create a version/tag for a commit	git tag v1.0
+git fetch	Get latest updates from remote without merging	git fetch origin
+git remote -v	Show remote repo URLs	git remote -v
+🔹 Quick Workflow Example
+
+Start project:
+
+git init
+
+
+Check status:
+
+git status
+
+
+Add file to staging:
+
+git add index.html
+
+
+Save snapshot:
+
+git commit -m "Added homepage"
+
+
+Link to GitHub:
+
+git remote add origin <url>
+
+
+Upload to GitHub:
+
+git push origin main
